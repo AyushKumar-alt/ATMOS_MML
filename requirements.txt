@@ -1,0 +1,24 @@
+# ATMOS Consolidated Environment Requirements
+# Python >= 3.10, Recommended 3.12
+# PyTorch should be installed matching your CUDA version, e.g.:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+
+torch>=2.2.0
+torchvision>=0.17.0
+numpy>=1.26.0,<2.0.0
+rasterio>=1.3.9
+kornia>=0.7.2
+matplotlib>=3.8.0
+pyyaml>=6.0.1
+pandas>=2.2.0
+Pillow>=10.2.0
+
+# Phase 3 Application Backend
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+python-multipart>=0.0.9
+
+# Testing & Verification
+pytest>=8.0.0
+httpx>=0.27.0

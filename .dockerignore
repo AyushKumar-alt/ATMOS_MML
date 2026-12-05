@@ -1,0 +1,42 @@
+# Git & IDE
+.git
+.gitignore
+.idea
+.vscode
+*.swp
+*.swo
+.DS_Store
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend build artifacts
+node_modules/
+**/node_modules/
+phase3_atmos_application/frontend/dist/
+phase3_atmos_application/frontend/.vite/
+
+# Research Data & Model Weights (MUST be mounted via volumes, never baked into images)
+data/
+artifacts/checkpoints/
+artifacts/evaluation_results/
+
+# Dynamic caches and outputs
+phase3_atmos_application/backend/cache/panels/*
+results/
+docker_test_results/
+test_docker_results/
+tmp/
+*.log
+

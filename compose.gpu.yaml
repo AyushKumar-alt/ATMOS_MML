@@ -1,0 +1,20 @@
+# ATMOS GPU Deployment Override (NVIDIA Container Toolkit Required)
+# Usage:
+#   docker compose -f compose.yaml -f compose.gpu.yaml up -d --build
+
+services:
+  backend:
+    build:
+      args:
+        TORCH_BACKEND: cu124
+    image: atmos-backend:gpu
+    environment:
+      - ATMOS_DEVICE=cuda
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+

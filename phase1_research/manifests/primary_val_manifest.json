@@ -1,0 +1,321 @@
+{
+  "manifest_name": "phase14g_primary_val_manifest",
+  "split": "primary_val",
+  "total_count": 10,
+  "accepted_count": 10,
+  "pending_count": 0,
+  "timestamp": "2026-11-05T10:48:23.022226+00:00",
+  "records": [
+    {
+      "roi_id": "roi446995",
+      "split": "val",
+      "subsplit": "primary_val",
+      "source_split": "val",
+      "input_optical_timestamp": "2022-07-20 09:45:22",
+      "target_optical_timestamp": "2022-08-14 09:45:30",
+      "sar_timestamp": "2022-07-20 17:08:16",
+      "signed_target_input_gap_days": 25.000092592592594,
+      "abs_target_input_gap_days": 25.000092592592594,
+      "sar_input_gap_hours": 7.381666666666667,
+      "latitude": 19.40000000000001,
+      "longitude": 14.849734826163823,
+      "file_paths": {
+        "input_s2_path": "data/allclear/primary_validation/roi446995/roi446995_s2_toa_2022_7_20_median.tif",
+        "sar_path": "data/allclear/primary_validation/roi446995/roi446995_s1_2022_7_20_median.tif",
+        "target_s2_path": "data/allclear/primary_validation/roi446995/roi446995_s2_toa_2022_8_14_median.tif",
+        "input_mask_path": "data/allclear/primary_validation/roi446995/roi446995_cld_shdw_2022_7_20_median.tif",
+        "target_mask_path": "data/allclear/primary_validation/roi446995/roi446995_cld_shdw_2022_8_14_median.tif"
+      },
+      "file_checksums": {
+        "input_s2_sha256": "fe76a0b40f277142ed4491d7052c55883c04a174a39aa422c482ec7c33a42af7",
+        "sar_sha256": "59b912f477e3981776e8b189dadeaaa165c94fa34d1417ba79780610e2cbb170",
+        "target_s2_sha256": "64d40e5afe46aedd27b57fe0f6b41eb9d9e0250a6b84c67808c38fc3660aa86f",
+        "input_mask_sha256": "daac2038b3473ac29162fcedf9b15d7ebb22753cc17a0acecc3ebe90e1c9551a",
+        "target_mask_sha256": "5af46a0d7999775f9849ab262cce4237febb601c70129d144bb4c85dab037639"
+      },
+      "target_valid_fraction": 1.0,
+      "acquisition_status": "ACCEPTED",
+      "eligibility_status": "ELIGIBLE"
+    },
+    {
+      "roi_id": "roi27318",
+      "split": "val",
+      "subsplit": "primary_val",
+      "source_split": "val",
+      "input_optical_timestamp": "2022-01-20 13:51:37",
+      "target_optical_timestamp": "2022-02-19 13:51:36",
+      "sar_timestamp": "2022-01-20 09:06:43",
+      "signed_target_input_gap_days": 29.999988425925928,
+      "abs_target_input_gap_days": 29.999988425925928,
+      "sar_input_gap_hours": -4.748333333333333,
+      "latitude": -32.9,
+      "longitude": -56.5441906653426,
+      "file_paths": {
+        "input_s2_path": "data/allclear/primary_validation/roi27318/roi27318_s2_toa_2022_1_20_median.tif",
+        "sar_path": "data/allclear/primary_validation/roi27318/roi27318_s1_2022_1_20_median.tif",
+        "target_s2_path": "data/allclear/primary_validation/roi27318/roi27318_s2_toa_2022_2_19_median.tif",
+        "input_mask_path": "data/allclear/primary_validation/roi27318/roi27318_cld_shdw_2022_1_20_median.tif",
+        "target_mask_path": "data/allclear/primary_validation/roi27318/roi27318_cld_shdw_2022_2_19_median.tif"
+      },
+      "file_checksums": {
+        "input_s2_sha256": "3d8290a41d193f2351046235e5b9e6f5730dce2a9443d2bca565e17b9998bf14",
+        "sar_sha256": "ff4950cfc4c1fc57401b556112dfea0c95ef28134a0215518b64f8e20d6e4a42",
+        "target_s2_sha256": "ec50c8149e8b6c8cd8a8107a821225c1810f041929ea6794bd3125ce43387362",
+        "input_mask_sha256": "a2a80e4217d532b13602e2c132a1a08d431210a3a0d24b88f0982f2dc7ee5a4c",
+        "target_mask_sha256": "d89419e12516da6f1af2ef93d5140b3878f5945bc0364072ea5a05a27fcadb92"
+      },
+      "target_valid_fraction": 1.0,
+      "acquisition_status": "ACCEPTED",
+      "eligibility_status": "ELIGIBLE"
+    },
+    {
+      "roi_id": "roi251042",
+      "split": "val",
+      "subsplit": "primary_val",
+      "source_split": "val",
+      "input_optical_timestamp": "2022-01-27 13:33:11",
+      "target_optical_timestamp": "2022-01-22 13:33:17",
+      "sar_timestamp": "2022-01-27 08:50:16",
+      "signed_target_input_gap_days": -4.999930555555555,
+      "abs_target_input_gap_days": 4.999930555555555,
+      "sar_input_gap_hours": -4.715277777777778,
+      "latitude": -3.3999999999999915,
+      "longitude": -47.30512249443208,
+      "file_paths": {
+        "input_s2_path": "data/allclear/primary_validation/roi251042/roi251042_s2_toa_2022_1_27_median.tif",
+        "sar_path": "data/allclear/primary_validation/roi251042/roi251042_s1_2022_1_27_median.tif",
+        "target_s2_path": "data/allclear/primary_validation/roi251042/roi251042_s2_toa_2022_1_22_median.tif",
+        "input_mask_path": "data/allclear/primary_validation/roi251042/roi251042_cld_shdw_2022_1_27_median.tif",
+        "target_mask_path": "data/allclear/primary_validation/roi251042/roi251042_cld_shdw_2022_1_22_median.tif"
+      },
+      "file_checksums": {
+        "input_s2_sha256": "c6a1e223cdc6c4295c9dc316381f176ccbb3cee844c2d157c345ac625a73bbeb",
+        "sar_sha256": "89751664aaf8ad7d71465679d3ef5813e540ebd247412514303b160fe20b4bd5",
+        "target_s2_sha256": "0dfcc8178957d4f20f976f9de14075b0fc3de1e55704b3b2e50f4c79f0791007",
+        "input_mask_sha256": "b42e70a158ccadd6d2f6208df8491bc7b07e135e64e1792270d571d882dc3fec",
+        "target_mask_sha256": "cd7d48a53f596f5835283a194c29746934388cececd31b79e9eff30570956df2"
+      },
+      "target_valid_fraction": 0.93218994140625,
+      "acquisition_status": "ACCEPTED",
+      "eligibility_status": "ELIGIBLE"
+    },
+    {
+      "roi_id": "roi562283",
+      "split": "val",
+      "subsplit": "primary_val",
+      "source_split": "val",
+      "input_optical_timestamp": "2022-07-22 16:15:25",
+      "target_optical_timestamp": "2022-08-16 16:15:17",
+      "sar_timestamp": "2022-07-22 23:29:08",
+      "signed_target_input_gap_days": 24.999907407407406,
+      "abs_target_input_gap_days": 24.999907407407406,
+      "sar_input_gap_hours": 7.228611111111111,
+      "latitude": 29.0,
+      "longitude": -81.27740705433746,
+      "file_paths": {
+        "input_s2_path": "data/allclear/primary_validation/roi562283/roi562283_s2_toa_2022_7_22_median.tif",
+        "sar_path": "data/allclear/primary_validation/roi562283/roi562283_s1_2022_7_22_median.tif",
+        "target_s2_path": "data/allclear/primary_validation/roi562283/roi562283_s2_toa_2022_8_16_median.tif",
+        "input_mask_path": "data/allclear/primary_validation/roi562283/roi562283_cld_shdw_2022_7_22_median.tif",
+        "target_mask_path": "data/allclear/primary_validation/roi562283/roi562283_cld_shdw_2022_8_16_median.tif"
+      },
+      "file_checksums": {
+        "input_s2_sha256": "699293ffa829a529e56c549f66de25e0a5afdda9c1c935757e6f240d23c1b100",
+        "sar_sha256": "6828abd885dd5b8f6211454cd154fc3619d956c700128190a6b368cce469651b",
+        "target_s2_sha256": "784871e1a390e9fbd14bb9c96a64e7cc9c9ec311d143d5d2a9da5dd6c476d0db",
+        "input_mask_sha256": "2d6e7dea3baf7afcbf92f1ec80e8f841939ce175c6698c81724e4ec805ff8eb6",
+        "target_mask_sha256": "56dc1c99159b016b7b79f8d6ec78a42a55237d42c3673645dc35cc1e8cbb1048"
+      },
+      "target_valid_fraction": 0.9131622314453125,
+      "acquisition_status": "ACCEPTED",
+      "eligibility_status": "ELIGIBLE"
+    },
+    {
+      "roi_id": "roi280397",
+      "split": "val",
+      "subsplit": "primary_val",
+      "source_split": "val",
+      "input_optical_timestamp": "2022-06-15 08:10:27",
+      "target_optical_timestamp": "2022-05-31 08:10:17",
+      "sar_timestamp": "2022-06-15 16:04:51",
+      "signed_target_input_gap_days": -10.000023148148149,
+      "abs_target_input_gap_days": 10.000023148148149,
+      "sar_input_gap_hours": 7.9075,
+      "latitude": 0.0,
+      "longitude": 33.85940539038623,
+      "file_paths": {
+        "input_s2_path": "data/allclear/primary_validation/roi280397/roi280397_s2_toa_2022_6_15_median.tif",
+        "sar_path": "data/allclear/primary_validation/roi280397/roi280397_s1_2022_6_15_median.tif",
+        "target_s2_path": "data/allclear/primary_validation/roi280397/roi280397_s2_toa_2022_5_31_median.tif",
+        "input_mask_path": "data/allclear/primary_validation/roi280397/roi280397_cld_shdw_2022_6_15_median.tif",
+        "target_mask_path": "data/allclear/primary_validation/roi280397/roi280397_cld_shdw_2022_5_31_median.tif"
+      },
+      "file_checksums": {
+        "input_s2_sha256": "e1b4b98d62b2ea1fa5f72c29cabb5d5e4bbb364251467e0bc65ec8a9ba89f55e",
+        "sar_sha256": "0c7803dfc1881b36deefb4310d23e2d57f49bb43860eb4de1200aa79b6fe914a",
+        "target_s2_sha256": "47992e57b66c06791420ac8e975b6f2813a4dbc1c8d4f2bb9813f8b559e16803",
+        "input_mask_sha256": "964ff75c5363ff9bf758d770d9e486a83b25e4cffc909a61dec4dab7fe258ae9",
+        "target_mask_sha256": "ce151fe304477c7d51b90ef984b83323b1fa1b842fe7c5a7ede930c6c8663e84"
+      },
+      "target_valid_fraction": 1.0,
+      "acquisition_status": "ACCEPTED",
+      "eligibility_status": "ELIGIBLE"
+    },
+    {
+      "roi_id": "roi20987",
+      "split": "val",
+      "subsplit": "primary_val",
+      "source_split": "val",
+      "input_optical_timestamp": "2022-10-26 14:22:25",
+      "target_optical_timestamp": "2022-11-10 14:22:29",
+      "sar_timestamp": "2022-10-26 09:32:09",
+      "signed_target_input_gap_days": 10.000011574074074,
+      "abs_target_input_gap_days": 10.000011574074074,
+      "sar_input_gap_hours": -4.838333333333333,
+      "latitude": -34.5,
+      "longitude": -64.53288364249579,
+      "file_paths": {
+        "input_s2_path": "data/allclear/primary_validation/roi20987/roi20987_s2_toa_2022_10_26_median.tif",
+        "sar_path": "data/allclear/primary_validation/roi20987/roi20987_s1_2022_10_26_median.tif",
+        "target_s2_path": "data/allclear/primary_validation/roi20987/roi20987_s2_toa_2022_11_10_median.tif",
+        "input_mask_path": "data/allclear/primary_validation/roi20987/roi20987_cld_shdw_2022_10_26_median.tif",
+        "target_mask_path": "data/allclear/primary_validation/roi20987/roi20987_cld_shdw_2022_11_10_median.tif"
+      },
+      "file_checksums": {
+        "input_s2_sha256": "89da3a7d7137a6b1b88e2317d54abbc492264519b7ea4777ab8e84deacf6f672",
+        "sar_sha256": "ac900626b315e000adb215073a51a85fc7a8abd879050f41f9caa043530bdc72",
+        "target_s2_sha256": "05270173b05cb9953943a6f340c04b98853233ec634df2ede33fb6efc481c15e",
+        "input_mask_sha256": "15470f29cc149a9d408be838b273ad1b7b686b8e2bb4cc107662c9cbdb107739",
+        "target_mask_sha256": "8f9ccbff3b33f6fcdd0b976ef4f97190d4a5e56bb314c0a851b3caf4d0d87f74"
+      },
+      "target_valid_fraction": 1.0,
+      "acquisition_status": "ACCEPTED",
+      "eligibility_status": "ELIGIBLE"
+    },
+    {
+      "roi_id": "roi122219",
+      "split": "val",
+      "subsplit": "primary_val",
+      "source_split": "val",
+      "input_optical_timestamp": "2022-09-29 14:28:11",
+      "target_optical_timestamp": "2022-10-24 14:28:13",
+      "sar_timestamp": "2022-09-30 09:44:11",
+      "signed_target_input_gap_days": 25.00002314814815,
+      "abs_target_input_gap_days": 25.00002314814815,
+      "sar_input_gap_hours": 19.266666666666666,
+      "latitude": -19.599999999999994,
+      "longitude": -63.07964601769912,
+      "file_paths": {
+        "input_s2_path": "data/allclear/primary_validation/roi122219/roi122219_s2_toa_2022_9_29_median.tif",
+        "sar_path": "data/allclear/primary_validation/roi122219/roi122219_s1_2022_9_30_median.tif",
+        "target_s2_path": "data/allclear/primary_validation/roi122219/roi122219_s2_toa_2022_10_24_median.tif",
+        "input_mask_path": "data/allclear/primary_validation/roi122219/roi122219_cld_shdw_2022_9_29_median.tif",
+        "target_mask_path": "data/allclear/primary_validation/roi122219/roi122219_cld_shdw_2022_10_24_median.tif"
+      },
+      "file_checksums": {
+        "input_s2_sha256": "afa88339be57e31f194481a890fba6d4badfd5b4ce26679295a6ec0dbf2658ae",
+        "sar_sha256": "3bfc123f40a2f6c7ad46adad48309898e09ada4eb6c02b1f949e07fa038eec85",
+        "target_s2_sha256": "1eebeae46647cb77e433f2c0c2ab7c6bcd80750029a817840d75074057ad05c7",
+        "input_mask_sha256": "1a6b01136db5eba3f1f22b462cad21f3ca6999c64eb043aeb3354020560493e9",
+        "target_mask_sha256": "bb99e58ffcdb7693e44f76a5e7ce1086ae777eaac2674acb1a073d83431f8795"
+      },
+      "target_valid_fraction": 1.0,
+      "acquisition_status": "ACCEPTED",
+      "eligibility_status": "ELIGIBLE"
+    },
+    {
+      "roi_id": "roi255259",
+      "split": "val",
+      "subsplit": "primary_val",
+      "source_split": "val",
+      "input_optical_timestamp": "2022-10-05 02:58:49",
+      "target_optical_timestamp": "2022-09-25 02:58:51",
+      "sar_timestamp": "2022-10-04 22:16:48",
+      "signed_target_input_gap_days": -9.999976851851851,
+      "abs_target_input_gap_days": 9.999976851851851,
+      "sar_input_gap_hours": -4.700277777777778,
+      "latitude": -3.0,
+      "longitude": 111.4858096828047,
+      "file_paths": {
+        "input_s2_path": "data/allclear/primary_validation/roi255259/roi255259_s2_toa_2022_10_5_median.tif",
+        "sar_path": "data/allclear/primary_validation/roi255259/roi255259_s1_2022_10_4_median.tif",
+        "target_s2_path": "data/allclear/primary_validation/roi255259/roi255259_s2_toa_2022_9_25_median.tif",
+        "input_mask_path": "data/allclear/primary_validation/roi255259/roi255259_cld_shdw_2022_10_5_median.tif",
+        "target_mask_path": "data/allclear/primary_validation/roi255259/roi255259_cld_shdw_2022_9_25_median.tif"
+      },
+      "file_checksums": {
+        "input_s2_sha256": "75efd4af8a1edee41008c1af12b4c6ad9ab2dfa5206db9b6fe34e67581465173",
+        "sar_sha256": "0b3fc86a855cdfd36965dce063d35b2194198e2e517302d2b5e77004cb12f064",
+        "target_s2_sha256": "a02bc96f9a46f8620039733c5fb0c754e46473e0edfbfb42e1c7dd2b76e4af54",
+        "input_mask_sha256": "4d63d25f82a2922a0527576ec41497bc26767b478129306f32c9dfad24ed7a03",
+        "target_mask_sha256": "0430c47b1cc5d57d3bb011e44bb9c7f64751d069e8591992cf32dd0410aaf486"
+      },
+      "target_valid_fraction": 1.0,
+      "acquisition_status": "ACCEPTED",
+      "eligibility_status": "ELIGIBLE"
+    },
+    {
+      "roi_id": "roi373984",
+      "split": "val",
+      "subsplit": "primary_val",
+      "source_split": "val",
+      "input_optical_timestamp": "2022-11-25 08:16:59",
+      "target_optical_timestamp": "2022-11-20 08:17:00",
+      "sar_timestamp": "2022-11-25 03:33:31",
+      "signed_target_input_gap_days": -15.00005787037037,
+      "abs_target_input_gap_days": 15.00005787037037,
+      "sar_input_gap_hours": -4.726666666666667,
+      "latitude": 11.400000000000006,
+      "longitude": 34.65267933087608,
+      "file_paths": {
+        "input_s2_path": "data/allclear/primary_validation/roi373984/roi373984_s2_toa_2022_11_25_median.tif",
+        "sar_path": "data/allclear/primary_validation/roi373984/roi373984_s1_2022_11_25_median.tif",
+        "target_s2_path": "data/allclear/primary_validation/roi373984/roi373984_s2_toa_2022_11_20_median.tif",
+        "input_mask_path": "data/allclear/primary_validation/roi373984/roi373984_cld_shdw_2022_11_25_median.tif",
+        "target_mask_path": "data/allclear/primary_validation/roi373984/roi373984_cld_shdw_2022_11_20_median.tif"
+      },
+      "file_checksums": {
+        "input_s2_sha256": "ec7ef83b3a992b3eb6ba1a79f5c226689895aa6e177d5bd140421e02a1c59dd0",
+        "sar_sha256": "eec58032ef0482f28f2d349b0d147c8f613dee8b1f58eee4a1187912c0ddd290",
+        "target_s2_sha256": "a96f009bccc1dbcdd2b8aa33edb0a2e04e7b078c7359a451cebccb61a2247480",
+        "input_mask_sha256": "0581199da33a2b2acebe9e52a331f8e31358179e0513f98e122c5ff58824b1cd",
+        "target_mask_sha256": "f32715aa6b8e7216bc9a5329b0ae40ac4cd36d9e4565d031f930fddf61d44282"
+      },
+      "target_valid_fraction": 1.0,
+      "acquisition_status": "ACCEPTED",
+      "eligibility_status": "ELIGIBLE"
+    },
+    {
+      "roi_id": "roi177236",
+      "split": "val",
+      "subsplit": "primary_val",
+      "source_split": "val",
+      "input_optical_timestamp": "2022-11-25 13:25:56",
+      "target_optical_timestamp": "2022-10-06 13:26:04",
+      "sar_timestamp": "2022-11-25 08:36:36",
+      "signed_target_input_gap_days": -49.999907407407406,
+      "abs_target_input_gap_days": 49.999907407407406,
+      "sar_input_gap_hours": -4.822222222222222,
+      "latitude": -12.700000000000005,
+      "longitude": -45.94871794871796,
+      "file_paths": {
+        "input_s2_path": "data/allclear/primary_validation/roi177236/roi177236_s2_toa_2022_11_25_median.tif",
+        "sar_path": "data/allclear/primary_validation/roi177236/roi177236_s1_2022_11_25_median.tif",
+        "target_s2_path": "data/allclear/primary_validation/roi177236/roi177236_s2_toa_2022_10_6_median.tif",
+        "input_mask_path": "data/allclear/primary_validation/roi177236/roi177236_cld_shdw_2022_11_25_median.tif",
+        "target_mask_path": "data/allclear/primary_validation/roi177236/roi177236_cld_shdw_2022_10_6_median.tif"
+      },
+      "file_checksums": {
+        "input_s2_sha256": "f66a17cfbc49cdf28bcbb185aee0c218366af95a1d89d8292603a7be7189334f",
+        "sar_sha256": "f772685e84e44281677602b82840f8ddbe4098f8450dae92e29b01c4a0083129",
+        "target_s2_sha256": "d251f6eb413101d3274b797c05fbcf0b103b8a072963840c89e18ad7cc0048da",
+        "input_mask_sha256": "80f6c1812fd74015e0427040a5fb515ffc25762203c3a7bb5bd0eb8b8a2c2550",
+        "target_mask_sha256": "4d039393b0722ee3d36b3aaf49742e0128efbc76ffa25943a4aa56b1fbadf6f1"
+      },
+      "target_valid_fraction": 1.0,
+      "acquisition_status": "ACCEPTED",
+      "eligibility_status": "ELIGIBLE"
+    }
+  ],
+  "dataset_root": "data/allclear/primary_validation"
+}

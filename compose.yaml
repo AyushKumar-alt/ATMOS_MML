@@ -1,0 +1,51 @@
+# ATMOS Production Docker Compose Configuration (Default: CPU-Compatible)
+# For GPU-accelerated deployment with NVIDIA Container Toolkit, use:
+#   docker compose -f compose.yaml -f compose.gpu.yaml up -d --build
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: phase3_atmos_application/backend/Dockerfile
+      args:
+        TORCH_BACKEND: cpu
+    image: atmos-backend:cpu
+    container_name: atmos-backend
+    restart: unless-stopped
+    environment:
+      - ATMOS_REPO_ROOT=/app
+      - ATMOS_DEVICE=cpu
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ${DATA_HOST_PATH:-./data/allclear}:/app/data/allclear:ro
+      - ${CHECKPOINTS_HOST_PATH:-./artifacts/checkpoints}:/app/artifacts/checkpoints:ro
+      - ${EVAL_HOST_PATH:-./artifacts/evaluation_results}:/app/artifacts/evaluation_results:ro
+      - ${MANIFESTS_HOST_PATH:-./phase1_research/manifests}:/app/phase1_research/manifests:ro
+      - ${CACHE_HOST_PATH:-./phase3_atmos_application/backend/cache/panels}:/app/phase3_atmos_application/backend/cache/panels:rw
+      - ${RESULTS_HOST_PATH:-./results}:/app/results:rw
+      - ${DOCKER_TEST_RESULTS_HOST_PATH:-./docker_test_results}:/app/docker_test_results:rw
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+    networks:
+      - atmos-network
+
+  frontend:
+    build:
+      context: ./phase3_atmos_application/frontend
+      dockerfile: Dockerfile
+    image: atmos-frontend:latest
+    container_name: atmos-frontend
+    restart: unless-stopped
+    ports:
+      - "${FRONTEND_PORT:-80}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - atmos-network
+
+networks:
+  atmos-network:
+    name: atmos-network
+    driver: bridge
+
